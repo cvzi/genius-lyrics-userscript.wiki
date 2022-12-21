@@ -20,7 +20,7 @@ To make them easier to use & read & adapt further changes, we must do some codin
 
 
 Related Issues: 
-[Genius Lyrics #18 - Styles & Coding ](https://github.com/cvzi/genius-lyrics-userscript/issues/18)
-[Genius Lyrics #15 - AutoScrolling ](https://github.com/cvzi/genius-lyrics-userscript/issues/15)
-[Genius Lyrics #37 - WithPrimis ](https://github.com/cvzi/genius-lyrics-userscript/pull/37)
+* [Genius Lyrics #18 - Styles & Coding ](https://github.com/cvzi/genius-lyrics-userscript/issues/18)
+* [Genius Lyrics #15 - AutoScrolling ](https://github.com/cvzi/genius-lyrics-userscript/issues/15)
+* [Genius Lyrics #37 - WithPrimis ](https://github.com/cvzi/genius-lyrics-userscript/pull/37)
 
