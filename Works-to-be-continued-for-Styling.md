@@ -1,13 +1,13 @@
 Genius Themes
 - Native Theme - obsolete
-- Native Theme + React (desktop_react) - Majority
-- Native Theme + React + Primis (desktop_react_atf) - cookie based
+- Native Theme + React (`desktop_react`) - Majority
+- Native Theme + React + Primis (`desktop_react_atf`) - cookie based
 
 The styling used in this Userscript
-- Genius React (geniusReact)
-- Genius React with Primis (geniusReactPrimis?)
-- Clean White (cleanwhite)
-- Spotify (spotify)
+- Genius React (`geniusReact`)
+- Genius React with Primis (`geniusReactPrimis?`) 
+- Clean White (`cleanwhite`)
+- Spotify (`spotify`)
 
 
 To make them easier to use & read & adapt further changes, we must do some coding reviews!!
