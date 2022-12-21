@@ -24,3 +24,7 @@ Related Issues:
 * [Genius Lyrics #15 - AutoScrolling ](https://github.com/cvzi/genius-lyrics-userscript/issues/15)
 * [Genius Lyrics #37 - WithPrimis ](https://github.com/cvzi/genius-lyrics-userscript/pull/37)
 
+Note:
+Do not use `:has(...)` !!
+`content-visibility` alone is not preferred.
+
